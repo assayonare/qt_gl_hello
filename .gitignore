@@ -1,0 +1,40 @@
+# Out-of-source builds
+/build/
+/build-*/
+/cmake-build-*/
+
+# qmake / Qt generated files
+Makefile
+Makefile.*
+.qmake.stash
+.qmake.cache
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.pro.user
+*.pro.user.*
+*.qbs.user
+
+# Compiled objects and application bundles
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.app/
+*.dSYM/
+*.metallib
+*.air
+
+# Local IDE and OS state
+.qtcreator/
+.vscode/
+.DS_Store
+._*
+*.swp
+*.swo
+*~

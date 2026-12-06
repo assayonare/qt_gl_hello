@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>pathtracer.metal</file>
+        <file>triangle.vert</file>
+        <file>triangle.frag</file>
+    </qresource>
+</RCC>
